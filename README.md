@@ -26,4 +26,4 @@ A simple Student Management System built using HTML, CSS and JavaScript.
 
 ## Author
 
-Your Name
+Md.Abujar  Giffari Afrid
