@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Management System</h1>
+
+        <input type="text" id="name"
+        placeholder="Student Name">
+
+        <input type="email" id="email"
+        placeholder="Student Email">
+
+        <input type="text" id="department"
+        placeholder="Department">
+
+        <input type="number" id="marks"
+        placeholder="Marks (0-100)" min="0" max="100">
+
+        <button id="addBtn">Add Student</button>
+
+        <h2>Student Statistics</h2>
+
+        <div class="stats">
+            <p>Total Students: <span id="totalStudents">0</span></p>
+            <p>Average Marks: <span id="averageMarks">0</span></p>
+        </div>
+
+        <h2>Student List</h2>
+
+        <button id="allBtn">All Students</button>
+        <button id="passedBtn">Passed Students</button>
+
+        <div id="studentList"></div>
+
+        <h2>Student Names</h2>
+        <div id="studentNames"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
